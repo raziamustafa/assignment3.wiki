@@ -36,19 +36,21 @@ _**### Aasigment Database**_
 
 
 
-Advantages:
+**# Advantages:**
               1 flexible data model 
               2 Big data
               3 economical 
               4 elastic scaling
               5 fast process
               6 simple data model
-Disadvantages:
+## # Disadvantages:
              1 less security
              2 Different query languages 
              3 compromise consistency
              4 less reliable 
               
+**# Difference between SQL and NOSQL**
+
      
                     
 
