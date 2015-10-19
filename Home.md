@@ -48,10 +48,16 @@ _**### Aasigment Database**_
              2 Different query languages 
              3 compromise consistency
              4 less reliable 
-              
+               
 **# Difference between SQL and NOSQL**
 
-     
+     1: Sql database are primarily called as relational database.whereas nosql are primarily called non-relational database.
+     2: Sql database are tables based database whereas no sql database are documentation,based,key-value graph database or wide colum stories.
+     3:Sql database have predefined  schema whereas no sql database have dynamic schema for unstructured data.
+     4:Sql are vertically salable whereas whereas nosql database are horizontally salable .
+     5:Sql database are uses structure query language for defining and manipulating the data,which is very powerful whereas nosql database quries are forced on collection of documents sometime it is also called unstructured query language.
+     6:Sql database example mysql ,oracle,sqlite, postgres ,ms sql.nosql example mango db ,big table, rides,hbase.
+     7:Sql database are good fit for complex query,nosql are no good fit for complex query.     
                     
 
  
